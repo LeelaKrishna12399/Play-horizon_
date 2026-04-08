@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML / JS lab — forms, loops, canvas (course reference)</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 1rem auto; padding: 0 1rem; }
+      fieldset { margin: 1rem 0; padding: 1rem; }
+      .stack { position: relative; height: 120px; margin: 1rem 0; }
+      .layer { position: absolute; width: 100px; height: 60px; border: 2px solid #333; display: flex; align-items: center; justify-content: center; }
+      #a { background: #fca5a5; z-index: 1; top: 10px; left: 10px; }
+      #b { background: #86efac; z-index: 2; top: 40px; left: 40px; }
+      #c { background: #93c5fd; z-index: 3; top: 70px; left: 70px; }
+      canvas { border: 1px solid #999; display: block; margin-top: 0.5rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Vanilla HTML / CSS / JS demos</h1>
+
+    <fieldset>
+      <legend>Preferences (radio &amp; checkbox)</legend>
+      <label><input type="radio" name="theme" value="dark" checked /> Dark</label>
+      <label><input type="radio" name="theme" value="light" /> Light</label>
+      <p>
+        <label><input type="checkbox" id="notify" /> Enable notifications (demo)</label>
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Pull-down &amp; list box</legend>
+      <label for="one">Select one:</label>
+      <select id="one" name="one">
+        <option>Apple</option>
+        <option>Banana</option>
+        <option>Cherry</option>
+      </select>
+      <p>
+        <label for="multi">Multi-select (list box):</label><br />
+        <select id="multi" multiple size="3">
+          <option>North</option>
+          <option>South</option>
+          <option>East</option>
+          <option>West</option>
+        </select>
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Textarea</legend>
+      <label for="notes">Notes:</label>
+      <textarea id="notes" rows="3" cols="40" placeholder="Type here…"></textarea>
+    </fieldset>
+
+    <section>
+      <h2>z-index stacking</h2>
+      <div class="stack" id="stackBox">
+        <div class="layer" id="a">z-index 1</div>
+        <div class="layer" id="b">z-index 2</div>
+        <div class="layer" id="c">z-index 3</div>
+      </div>
+      <button type="button" id="cycleZ">Cycle top layer (JS changes z-index)</button>
+    </section>
+
+    <section>
+      <h2>Canvas</h2>
+      <canvas id="cv" width="240" height="80"></canvas>
+    </section>
+
+    <script src="./vanilla-lab.js"></script>
+  </body>
+</html>

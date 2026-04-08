@@ -1,0 +1,10 @@
+{
+  "name": "quiz-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static HTML + CSS + ES modules. React is loaded from CDN (import map). Use a local HTTP server (see README).",
+  "scripts": {
+    "start": "npx --yes serve . -l 5173",
+    "dev": "npx --yes serve . -l 5173"
+  }
+}

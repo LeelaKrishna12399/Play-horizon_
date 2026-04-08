@@ -1,0 +1,9 @@
+{
+  "name": "web-programming-project",
+  "private": true,
+  "description": "Run the arcade app from the quiz-game folder. Scripts below forward npm commands so you can run from this directory.",
+  "scripts": {
+    "start": "npm --prefix quiz-game start",
+    "dev": "npm --prefix quiz-game run dev"
+  }
+}
